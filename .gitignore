@@ -1,2 +1,4 @@
 *.data
 images/
+config.bat
+node_modules
